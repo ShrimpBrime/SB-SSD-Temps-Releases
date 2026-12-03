@@ -1,6 +1,38 @@
 SB SSD Temps - The Best Free NVMe SSD Temperature Monitor for Windows 11
 
-SB SSD Temps v1.33 RC 
+# SB SSD Temps v1.51 — Free NVMe & SSD Temperature Monitor for Windows
+
+[sb-ssd-temps-v1.51-demo.webm](https://github.com/user-attachments/assets/054b1073-8aba-4196-9bd2-e43480bad58b)
+
+
+SB SSD Temps gives you one dashboard for drive temperatures, session peaks, and live read/write activity. Open any drive for a closer look, or keep the compact Mini Temps and Mini Tachs windows visible while you work.
+
+[Download SB SSD Temps v1.51](https://github.com/ShrimpBrime/SB-SSD-Temps-Releases/releases/download/SB_SSD_Temps_v1.51/SB_SSD_Temps_v1.51.zip) · [SBSSDTemps.com](https://sbssdtemps.com/)
+
+## What’s new in v1.51
+
+- **All-drive dashboard** with individual sensor readings, session peaks, and recent temperature trends.
+- **Live read/write tachometers** on the dashboard and an updated **Full Tach** view with peak throughput and temperature graphs.
+- **Mini Temps and Mini Tachs** are movable desktop windows with LED-style scrolling and pause controls.
+- **Optional dashboard auto-scroll** loops smoothly from the last drive back to the first. It starts off by default and includes pause and speed controls.
+- **Background temperature polling** keeps the interface responsive while drive readings refresh.
+- **Sensor Details** lets you inspect available readings in the app, save a timestamped report to your Desktop, or copy diagnostics from the dashboard.
+- **Refreshed graphite styling** across Drive Details, Thermal History, About, and Support.
+
+## Getting started
+
+Extract the ZIP and run `SB_SSD_Temps_v1.51_PORTABLE.exe`. No installation is required. The app supports **64-bit Windows 10 and Windows 11** and requests administrator access for read-only hardware monitoring. Available readings depend on the drive and controller.
+
+## SHA-256 checksums
+
+| File | SHA-256 |
+|---|---|
+| `SB_SSD_Temps_v1.51.zip` | `CA080EDF99B62C14A9C6DA5C17C12397D2AF75E31594CFAD120701D0A1192CEB` |
+| `SB_SSD_Temps_v1.51_PORTABLE.exe` inside the ZIP | `7CF968053B1E0E098B4F33457059B2DF28972D7E1234197F5A91124698287EB1` |
+
+The portable EXE is digitally signed using Microsoft Azure Artifact Signing.
+
+Older Versions - SB SSD Temps v1.33 RC 
 
 <img width="1920" height="1080" alt="Screenshot 2026-08-06 211555" src="https://github.com/user-attachments/assets/abb3a39d-ba9b-4b56-ae2b-6e29aa54d01c" />
 
