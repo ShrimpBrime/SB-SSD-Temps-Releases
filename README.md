@@ -6,6 +6,11 @@ SB SSD Temps gives you one dashboard for drive temperatures, session peaks, and 
 
 [sb-ssd-temps-v1.51-demo.webm](https://github.com/user-attachments/assets/054b1073-8aba-4196-9bd2-e43480bad58b)
 
+## Related tools
+
+- [SB Stability Tracker](https://github.com/ShrimpBrime/Stability-Tracker) — Windows stability diagnostics, hardware telemetry, and frame-time analysis.
+- [R-Team OC](https://github.com/ShrimpBrime/R-Team-OC) — AMD Radeon tuning and live GPU telemetry on Windows.
+
 ## What’s new in v1.51
 
 - **All-drive dashboard** with individual sensor readings, session peaks, and recent temperature trends.
