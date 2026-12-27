@@ -601,3 +601,6 @@ The MPL-2.0 license is available at:
 https://www.mozilla.org/MPL/2.0/
 
 SB SSD Temps and ShrimpBrime are not affiliated with or endorsed by the Libre Hardware Monitor project or its contributors. Third-party names and trademarks belong to their respective owners.
+
+Enjoying our software? Consider supporting independent development with an optional contribution. Thank you!
+https://paypal.me/ShrimpBrime
