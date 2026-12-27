@@ -1,13 +1,10 @@
-SB SSD Temps - The Best Free NVMe SSD Temperature Monitor for Windows 11
-
 # SB SSD Temps v1.51 — Free NVMe & SSD Temperature Monitor for Windows
-
-[sb-ssd-temps-v1.51-demo.webm](https://github.com/user-attachments/assets/054b1073-8aba-4196-9bd2-e43480bad58b)
-
 
 SB SSD Temps gives you one dashboard for drive temperatures, session peaks, and live read/write activity. Open any drive for a closer look, or keep the compact Mini Temps and Mini Tachs windows visible while you work.
 
 [Download SB SSD Temps v1.51](https://github.com/ShrimpBrime/SB-SSD-Temps-Releases/releases/download/SB_SSD_Temps_v1.51/SB_SSD_Temps_v1.51.zip) · [SBSSDTemps.com](https://sbssdtemps.com/)
+
+[sb-ssd-temps-v1.51-demo.webm](https://github.com/user-attachments/assets/054b1073-8aba-4196-9bd2-e43480bad58b)
 
 ## What’s new in v1.51
 
